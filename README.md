@@ -22,6 +22,8 @@ This project uses a stroke dataset to practice a complete binary classification 
 6. **Compared prediction thresholds**  
    Logistic Regression produces a probability for each case. I tested thresholds from `0.1` to `0.5` to see how they affect precision and recall. For example, at threshold `0.3`, recall was about `0.92` and precision about `0.10`. This catches more positive cases, but also gives more false positives.
 
+7. **Used an ROC-AUC curve and PR curve**
+   I recorded a 0.82 roc-auc curve. Since we were dealing with stroke detection, i kept a target recall of 0.92 and to match that i used the PR curve where after i finalised the threshold that is 0.32 along with 0.105 precision which is decent when you have a 95/5 split data.
 ## Files
 
 - `main.ipynb` — notebook with the analysis and model
